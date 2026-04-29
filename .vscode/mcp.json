@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "youtube-mcp-server": {
+      "type": "stdio",
+      "command": "npm",
+      "args": ["start"],
+      "env": {
+        "YOUTUBE_API_KEY": "${env:YOUTUBE_API_KEY}"
+      }
+    }
+  }
+}
